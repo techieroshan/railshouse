@@ -1,11 +1,13 @@
 # Read about fixtures at https://api.rubyonrails.org/classes/ActiveRecord/FixtureSet.html
 
 one:
-  title: MyString
+  title: First Article
+  slug: first-article
   content: MyText
   published_at: 2025-10-10 09:10:21
 
 two:
-  title: MyString
+  title: Second Article
+  slug: second-article
   content: MyText
   published_at: 2025-10-10 09:10:21
