@@ -108,7 +108,7 @@ module MetaTagsHelper
       "logo": "#{request.base_url}/icon.png",
       "image": "#{request.base_url}/icon.png",
       "description": "Premier Ruby on Rails development and consulting company serving Dallas-Fort Worth, Texas and nationwide.",
-      "telephone": "+18575672674",
+      "telephone": "+1-512-666-8906",
       "address": {
         "@type": "PostalAddress",
         "addressLocality": "Fort Worth",

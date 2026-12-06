@@ -27,7 +27,7 @@ class FooterTest < ApplicationSystemTestCase
     within("footer") do
       assert_text "Fort Worth, TX USA"
       # Phone number without formatting
-      assert_selector "a[href='tel:+18575672674']"
+      assert_selector "a[href='tel:+15126668906']"
     end
   end
   

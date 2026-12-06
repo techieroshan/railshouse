@@ -7,7 +7,7 @@ class ContactFlowsTest < ApplicationSystemTestCase
     assert_selector "h1", text: "Contact us"
     
     # Verify new contact information is displayed
-    assert_text "+1 857 567 2674"
+    assert_text "512-666-8906"
     assert_text "+1 469 532 0777"
   end
   

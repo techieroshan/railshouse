@@ -5,7 +5,7 @@ class NavigationTest < ApplicationSystemTestCase
     visit root_url
     
     within("header") do
-      assert_text "+1 857 567 2674"
+      assert_text "512-666-8906"
     end
   end
   
