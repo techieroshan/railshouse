@@ -44,7 +44,7 @@
                 <div class="col-md-6 col-sm-12 col-lg-6 blog-single">
                   <div class="blog-single-inner">
                     <div class="blog-img">
-                      <%= image_tag "blog#{rand(1..4)}.png", alt: article.title %>
+                      <%= image_tag article_image_for(article), alt: article.title %>
                     </div>
                     <div class="blog-cont-wrapper">
                       <div class="date"><%= article_date.day %>
