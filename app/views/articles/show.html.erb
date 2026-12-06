@@ -50,7 +50,7 @@
               <% article_date = @article.published_at || @article.created_at || Time.current %>
               <p><strong>Published on:</strong> <%= article_date.strftime('%B %d, %Y') %></p>
               <div class="content">
-                <%= @article.content.html_safe %>
+                <%= sanitize(@article.content, tags: %w[p br h1 h2 h3 h4 h5 h6 ul ol li strong em b i a code pre blockquote table thead tbody tr th td div span img hr], attributes: %w[href src alt title class id target rel]) %>
               </div>
             </div>
           </div>
