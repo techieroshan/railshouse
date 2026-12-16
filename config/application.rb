@@ -16,6 +16,16 @@ module Railshouse
     # Common ones are `templates`, `generators`, or `middleware`, for example.
     config.autoload_lib(ignore: %w[assets tasks])
 
+    # Render dynamic 404 page using the site's application layout (header & footer),
+    # while keeping static public error pages for other status codes (e.g. 500, 422).
+    config.exceptions_app = lambda do |env|
+      if env["PATH_INFO"] == "/404"
+        ErrorsController.action(:not_found).call(env)
+      else
+        ActionDispatch::PublicExceptions.new(Rails.public_path).call(env)
+      end
+    end
+
     # Configuration for the application, engines, and railties goes here.
     #
     # These settings can be overridden in specific environments using the files

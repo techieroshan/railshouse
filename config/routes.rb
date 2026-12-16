@@ -34,6 +34,9 @@ Rails.application.routes.draw do
    # Sitemap
    get 'sitemap.xml', to: 'sitemaps#index', defaults: { format: 'xml' }
 
+   # Error pages
+   match '/404', to: 'errors#not_found', via: :all
+
  # get 'home/index'
 
 

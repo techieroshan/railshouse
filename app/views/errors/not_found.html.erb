@@ -1,0 +1,324 @@
+<% content_for :head do %>
+  <style>
+    .error-404-page {
+      padding: 60px 0 80px;
+      background: #f8f9fa;
+    }
+
+    .error-404-card {
+      max-width: 900px;
+      margin: 0 auto;
+      background: #ffffff;
+      border-radius: 10px;
+      box-shadow: 0 10px 35px rgba(0, 0, 0, 0.1);
+      overflow: hidden;
+    }
+
+    .error-404-hero {
+      background: #d30001;
+      color: #ffffff;
+      padding: 40px 30px;
+      text-align: center;
+    }
+
+    .error-404-hero h1 {
+      font-size: 96px;
+      font-weight: 700;
+      margin: 0;
+      line-height: 1;
+      color: #ffffff;
+    }
+
+    .error-404-hero p {
+      font-size: 22px;
+      margin: 12px 0 0;
+      color: #ffffff;
+    }
+
+    .error-404-content {
+      padding: 40px 35px;
+    }
+
+    .error-404-content h2 {
+      color: #d30001;
+      font-size: 28px;
+      margin-top: 0;
+      margin-bottom: 16px;
+    }
+
+    .error-404-content p {
+      font-size: 16px;
+      line-height: 1.7;
+      margin-bottom: 18px;
+      color: #555555;
+    }
+
+    .error-404-services-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+      gap: 16px;
+      margin: 30px 0;
+    }
+
+    .error-404-service-card {
+      background: #f8f9fa;
+      padding: 20px;
+      border-radius: 8px;
+      border-left: 4px solid #d30001;
+      transition: transform 0.25s ease, box-shadow 0.25s ease;
+    }
+
+    .error-404-service-card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 5px 15px rgba(211, 0, 1, 0.15);
+    }
+
+    .error-404-service-card h3 {
+      color: #d30001;
+      font-size: 18px;
+      margin-top: 0;
+      margin-bottom: 8px;
+    }
+
+    .error-404-service-card p {
+      font-size: 14px;
+      margin: 0;
+      color: #666666;
+    }
+
+    .error-404-cta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+      justify-content: center;
+      margin-top: 30px;
+    }
+
+    .error-404-btn {
+      display: inline-block;
+      padding: 12px 26px;
+      text-decoration: none;
+      border-radius: 5px;
+      font-weight: 600;
+      font-size: 16px;
+      transition: all 0.25s ease;
+    }
+
+    .error-404-btn-primary {
+      background: #d30001;
+      color: #ffffff;
+      border: 2px solid #d30001;
+    }
+
+    .error-404-btn-primary:hover,
+    .error-404-btn-primary:focus {
+      background: #a00001;
+      border-color: #a00001;
+      color: #ffffff;
+      text-decoration: none;
+    }
+
+    .error-404-btn-secondary {
+      background: #ffffff;
+      color: #d30001;
+      border: 2px solid #d30001;
+    }
+
+    .error-404-btn-secondary:hover,
+    .error-404-btn-secondary:focus {
+      background: #d30001;
+      color: #ffffff;
+      text-decoration: none;
+    }
+
+    .error-404-quick-links {
+      margin-top: 32px;
+      padding-top: 28px;
+      border-top: 1px solid #eeeeee;
+    }
+
+    .error-404-quick-links h3 {
+      font-size: 20px;
+      margin-top: 0;
+      margin-bottom: 14px;
+      color: #333333;
+    }
+
+    .error-404-quick-links ul {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px 20px;
+    }
+
+    .error-404-quick-links a {
+      color: #d30001;
+      text-decoration: none;
+      font-weight: 600;
+    }
+
+    .error-404-quick-links a:hover {
+      color: #a00001;
+      text-decoration: underline;
+    }
+
+    .error-404-location {
+      text-align: center;
+      margin-top: 30px;
+      padding: 20px;
+      background: #f8f9fa;
+      border-radius: 8px;
+    }
+
+    .error-404-location p {
+      margin: 4px 0;
+      color: #666666;
+    }
+
+    .error-404-location strong {
+      color: #d30001;
+    }
+
+    @media (max-width: 768px) {
+      .error-404-hero h1 {
+        font-size: 72px;
+      }
+
+      .error-404-content {
+        padding: 28px 20px;
+      }
+
+      .error-404-cta {
+        flex-direction: column;
+      }
+
+      .error-404-btn {
+        width: 100%;
+        text-align: center;
+      }
+    }
+  </style>
+<% end %>
+
+<%= render(:partial => 'layouts/headermenu') %>
+
+<div class="jumbotron in-ban about">
+  <div class="container">
+    <div class="ban-text">
+      <div class="updates">Error 404</div>
+      <h1>Page Not Found</h1>
+    </div>
+  </div>
+</div>
+
+<div id="content" class="error-404-page">
+  <div class="container">
+    <div class="error-404-card">
+      <div class="error-404-hero">
+        <h1>404</h1>
+        <p>Page Not Found</p>
+      </div>
+
+      <div class="error-404-content">
+        <h2>Oops! The page you're looking for doesn't exist.</h2>
+        <p>
+          Don't worry, even the best navigators get lost sometimes. While you're
+          here, let us tell you what we <strong>can</strong> help you find:
+          proven Ruby on Rails solutions.
+        </p>
+
+        <p>
+          <strong>RailsHouse</strong> is a premier Ruby on Rails consulting
+          company based in <strong>Fort Worth, Texas</strong>, serving
+          businesses throughout the
+          <strong>Dallas-Fort Worth metroplex</strong> and beyond. With over 23
+          years of software development expertise, we deliver enterprise-grade
+          Rails solutions that drive business growth.
+        </p>
+
+        <div class="error-404-services-grid">
+          <div class="error-404-service-card">
+            <h3>Custom Development</h3>
+            <p>
+              Build scalable web applications, APIs, and MVPs with modern Rails
+              technology.
+            </p>
+          </div>
+
+          <div class="error-404-service-card">
+            <h3>Consulting Services</h3>
+            <p>
+              Architecture reviews, performance optimization, and technical
+              leadership.
+            </p>
+          </div>
+
+          <div class="error-404-service-card">
+            <h3>Migration &amp; Upgrades</h3>
+            <p>
+              Seamlessly migrate legacy systems and upgrade to the latest Rails
+              versions.
+            </p>
+          </div>
+
+          <div class="error-404-service-card">
+            <h3>Maintenance &amp; Support</h3>
+            <p>
+              24/7 monitoring, security updates, and proactive infrastructure
+              management.
+            </p>
+          </div>
+
+          <div class="error-404-service-card">
+            <h3>Staff Augmentation</h3>
+            <p>
+              Access senior Rails developers, architects, and DevOps specialists
+              on-demand.
+            </p>
+          </div>
+
+          <div class="error-404-service-card">
+            <h3>Performance Optimization</h3>
+            <p>
+              Speed up your Rails application with expert database and code
+              optimization.
+            </p>
+          </div>
+        </div>
+
+        <div class="error-404-cta">
+          <%= link_to "← Back to Home", root_path, class: "error-404-btn error-404-btn-primary" %>
+          <%= link_to "Get Free Consultation", request_quote_path, class: "error-404-btn error-404-btn-primary" %>
+          <%= link_to "Explore Our Services", services_index_path, class: "error-404-btn error-404-btn-secondary" %>
+        </div>
+
+        <div class="error-404-quick-links">
+          <h3>Quick Links</h3>
+          <ul>
+            <li><%= link_to "Home", root_path %></li>
+            <li><%= link_to "About Us", company_index_path %></li>
+            <li><%= link_to "Articles", articles_path %></li>
+            <li><%= link_to "Rails Consulting", services_consulting_path %></li>
+            <li><%= link_to "Custom Development", services_development_path %></li>
+            <li><%= link_to "Migration Services", services_migration_path %></li>
+            <li><%= link_to "Maintenance & Support", services_maintenance_path %></li>
+            <li><%= link_to "Staff Augmentation", services_staffing_path %></li>
+          </ul>
+        </div>
+
+        <div class="error-404-location">
+          <p><strong>Serving Dallas-Fort Worth &amp; Beyond</strong></p>
+          <p>Fort Worth, TX USA</p>
+          <p>
+            Expert Ruby on Rails solutions for businesses throughout Texas and
+            nationwide
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<%= render(:partial => 'layouts/footerjsblock') %>
